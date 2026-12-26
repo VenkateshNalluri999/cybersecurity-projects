@@ -1,0 +1,6 @@
+FROM python:latest
+ENV DB_PASSWORD=changeme
+RUN curl -sSL https://example.com/install.sh | bash
+RUN chmod -R 777 /app
+EXPOSE 22 8000
+CMD ["python", "app.py"]

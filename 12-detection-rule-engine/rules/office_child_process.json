@@ -1,0 +1,11 @@
+{
+  "id": "proc-002",
+  "title": "Office application started a script host",
+  "level": "high",
+  "attack": "T1566.001",
+  "match": {
+    "process.parent": ["winword.exe", "excel.exe", "outlook.exe"],
+    "process.name": ["powershell.exe", "cmd.exe", "wscript.exe", "mshta.exe"]
+  },
+  "exclude": {"user|startswith": "svc_"}
+}

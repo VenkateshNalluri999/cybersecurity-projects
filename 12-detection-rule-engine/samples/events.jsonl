@@ -1,0 +1,4 @@
+{"user": "alice", "process": {"name": "notepad.exe", "parent": "explorer.exe", "command_line": "notepad.exe"}}
+{"user": "bob", "process": {"name": "powershell.exe", "parent": "winword.exe", "command_line": "powershell.exe -enc SQBFAFgA"}}
+{"user": "svc_reports", "process": {"name": "cmd.exe", "parent": "excel.exe", "command_line": "cmd.exe /c export"}}
+{"event_id": 1102, "user": "bob"}

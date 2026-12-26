@@ -1,0 +1,7 @@
+{
+  "id": "proc-001",
+  "title": "PowerShell with an encoded command",
+  "level": "high",
+  "attack": "T1059.001",
+  "match": {"process.name": ["powershell.exe", "pwsh.exe"], "process.command_line|re": "\\s-e(nc|ncodedcommand)?\\s"}
+}
